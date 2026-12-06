@@ -1,0 +1,20 @@
+# Recall configuration.
+# Copy this file to config.toml (or run:  python -m recall init) and fill it in.
+# config.toml is git-ignored.
+#
+# Recall needs no key at all for its core job. A free Gemini key only powers the shared
+# 'ask' skill. Your cards live in a local file on your machine.
+
+[assistant]
+units = "metric"
+use_reference = true
+
+[keys]
+gemini_api_key = ""
+anthropic_api_key = ""
+
+[think]
+provider = "gemini"
+gemini_model = "gemini-3.5-flash-lite"
+gemini_backup_models = ["gemini-3.5-flash", "gemini-3.6-flash"]
+claude_model = "claude-opus-5-5"
